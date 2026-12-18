@@ -1,0 +1,9 @@
+{
+  "appId": "com.arapca.ogren",
+  "appName": "Arapça Öğren",
+  "webDir": "www",
+  "android": { "allowMixedContent": false },
+  "plugins": {
+    "LocalNotifications": { "smallIcon": "ic_stat_icon_config_sample", "iconColor": "#1F5F6B" }
+  }
+}
